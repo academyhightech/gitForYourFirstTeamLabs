@@ -8,11 +8,11 @@ Practice a shared Git workflow as Alex and Maya. Each exercise creates a new Tas
 
 Install Git 2.30+ and Python 3.10+. Node.js is optional for JavaScript checks. No Python packages or GitHub account are required.
 
-[Download all 12 labs as a ZIP](https://github.com/academyhightech/handsonlab/archive/refs/heads/main.zip) and extract the archive into a writable folder. Alternatively, run the following outside any work repository.
+[Download all 12 labs as a ZIP](https://github.com/academyhightech/gitForYourFirstTeamLabs/archive/refs/heads/main.zip) and extract the archive into a writable folder. Alternatively, run the following outside any work repository.
 
 ```bash
-git clone https://github.com/academyhightech/handsonlab.git
-cd handsonlab
+git clone https://github.com/academyhightech/gitForYourFirstTeamLabs.git
+cd gitForYourFirstTeamLabs
 ```
 
 Open Terminal A in the directory containing `lab.py`. If your launcher is `python3` or `py -3`, substitute it for `python`. Choose a lab below and run its start command once. In Terminal B, work in the printed Alex folder. In Terminal A, replace `ALEX_PATH` with that path when verifying. Keep the quotation marks.
