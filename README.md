@@ -21,6 +21,11 @@ Each new start creates a separate attempt. Keep the old one if you want to compa
 
 ## Check your download
 
+You can run and modify these labs privately for learning and teaching.
+Share the official repository link with students. Redistribution requires
+prior written permission, subject to the exceptions in the
+[Limited Educational Use License](LICENSE).
+
 First edition · All 12 labs use this runner.
 lab.py SHA-256 (LF) `0b2b1d77f03347d8201ba30c811d4170bc881cabaae6e385e55dc4bd8c8ee22c`.
 Check it with
