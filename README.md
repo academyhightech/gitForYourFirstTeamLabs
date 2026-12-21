@@ -1060,6 +1060,11 @@ prints `unset` in Bash, and `Test-Path Env:TASKFLOW_BOARD_VIEW` prints False
 in PowerShell. (`echo "$TASKFLOW_BOARD_VIEW"` cannot tell an unset variable
 from an empty one.)
 
+Without Node.js, label your predictions “Code reading only” in a separate
+note and in your update to Maya. Skip the record, verification and branch
+cleanup until you can run all three cases at F. The verifier reads your
+record without running JavaScript.
+
 Record what you saw. In a text editor, create flag-checks.txt in the
 taskflow-09-* folder, next to Alex and Maya, not inside Alex's clone.
 Replace F_ID with the ID that `git rev-parse main` printed.
